@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-03
+
+Fix the release workflow: release builds no longer fail on linker warnings
+from the musl cross builds, and the unsupported i686 manylinux wheel (CentOS 7
+is end-of-life) is no longer built.
+
 ## [0.2.1] - 2026-12-03
 
 Fix CI: drop the redundant `package.homepage` from `Cargo.toml`, which newer
