@@ -1,13 +1,12 @@
 [package]
 name = "ros2_tui"
-version = "0.2.0"
+version = "0.2.1"
 authors = ["Till Beemelmanns <till.beemelmanns@gmail.com>"]
 description = "A Terminal User Interface (TUI) for monitoring and managing ROS2 topics and parameters"
 repository = "https://github.com/Tillbeemelmanns/ros2_tui"
 license = "MIT"
 edition = "2021"
 readme = "README.md"
-homepage = "https://github.com/Tillbeemelmanns/ros2_tui"
 documentation = "https://docs.rs/ros2_tui"
 keywords = ["ros2", "tui", "terminal", "monitoring", "robotics"]
 categories = ["command-line-utilities", "development-tools"]

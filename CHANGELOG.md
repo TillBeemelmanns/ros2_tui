@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-03
+
+Fix CI: drop the redundant `package.homepage` from `Cargo.toml`, which newer
+Cargo warns about (and CI denies warnings).
+
 ## [0.2.0] - 2026-10-30
 
 Sensor viewers and no more `ros2` CLI: `v` opens a viewer for images, point
