@@ -113,7 +113,7 @@ impl BatteryState {
     pub fn hours_left(&self) -> Option<f64> {
         let current = measured(self.current)?;
         let charge = measured(self.charge)?;
-        (current < -0.01).then(|| charge / -current)
+        (current < -0.01).then_some(charge / -current)
     }
 
     /// Lowest and highest cell voltage, if cells are reported.
